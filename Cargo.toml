@@ -1,0 +1,14 @@
+[package]
+name = "netscan"
+version = "0.3.0"
+edition = "2024"
+description = "Fast TCP connect scanner for networks you own"
+authors = ["Nick S. Miller"]
+repository = "https://github.com/nsmiller007/netscan"
+license = "MIT"
+readme = "README.md"
+keywords = ["network", "scanner", "tcp", "cli"]
+categories = ["command-line-utilities", "network-programming"]
+
+[dependencies]
+clap = { version = "4.6.7", features = ["derive"] }
